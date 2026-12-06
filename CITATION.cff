@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and link to the tracker page."
+type: dataset
+title: "AI crawler blocking on small-business websites: a robots.txt tracker"
+abstract: "Repeated check of robots.txt on the same 1,200 small-business websites from OpenStreetMap in 20 cities of the US, Canada, the UK and Australia: which sites block GPTBot, OAI-SearchBot, ClaudeBot and other AI crawlers, and which rule does it. One row per site and check, domains removed."
+authors:
+  - given-names: Juri
+    family-names: Allikvee
+    affiliation: Vibrant Media
+  - name: Vibrant Media
+    website: "https://www.vibrantmedia.com"
+date-released: 2026-12-06
+license: CC-BY-4.0
+url: "https://www.vibrantmedia.com/blog/ai-crawler-blocking-tracker/"
+repository-code: "https://github.com/JuriAllikvee/ai-crawler-blocking-tracker"
+keywords:
+  - robots.txt
+  - AI crawlers
+  - GPTBot
+  - Cloudflare
+  - small business
+  - OpenStreetMap
+  - dataset
