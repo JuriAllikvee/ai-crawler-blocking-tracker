@@ -1,5 +1,7 @@
 # AI crawler blocking on small-business websites
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919386.svg)](https://doi.org/10.5281/zenodo.24919386)
+
 I keep reading the robots.txt of the same 1,200 small-business websites and write down which crawlers each file blocks, a new row set each time I check. Mostly I'm watching GPTBot and the other AI crawlers: do local shops, restaurants and dentists actually shut them out, or is it something else doing it?
 
 So far it's mostly something else. On 5 December 2026, **42 of 939 sites (4.5%) blocked GPTBot, and on 31 of those the only rule doing it was the block Cloudflare adds when a site turns on its managed robots.txt.** That's a setting in the Cloudflare dashboard, not a line anyone typed into the file. Only 2 of 939 blocked ChatGPT search (OAI-SearchBot).
@@ -55,6 +57,8 @@ To count as a small business a site had to appear only once in the whole export 
 ## Using it
 
 Data is CC BY 4.0. Use it however you like, just link back to the [tracker page](https://www.vibrantmedia.com/blog/ai-crawler-blocking-tracker/) as the source ("AI crawler blocking tracker, Vibrant Media").
+
+For a paper or a report, you can cite the archived copy on Zenodo instead: https://doi.org/10.5281/zenodo.24919386 (this DOI always points to the latest version).
 
 The first check is written up separately: [We checked 945 small-business sites. 42 block GPTBot, 2 block ChatGPT search](https://www.vibrantmedia.com/blog/small-business-sites-blocking-gptbot/). If you want to see what your own robots.txt allows, there's a free [robots.txt checker](https://www.vibrantmedia.com/robots-txt-checker/).
 
